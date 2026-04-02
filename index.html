@@ -2,6 +2,7 @@
 <html>
     <head>
         <title> My Portifolyo</title>
+        <link rel="icon" type="img/jpg" href="image%20the%20image.jpg">
         <style>
             * { box-sizing: border-box; }
             .div1{
@@ -9,13 +10,32 @@
                 min-height: 100vh;
                 display: flex;
                 flex-direction: column;
-                background-color: darkblue ;
                 justify-content: center;
                 align-items: center;
                 color: white;
+            
                 
 
             }
+            .div2{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                color: rgb(47, 244, 12);  
+
+            }
+
+            video{
+                position: absolute;
+                top: 0;
+                left: 0;
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+                z-index: -1;
+            }
+
             .port{
                 width: 100%;
                 min-height: 50vh;
@@ -56,16 +76,23 @@
     <body>
         
         <div class="div1">
-            <h2>Semih BOZKURT</h2>
-            <p>Programer: Python~HTML~CSS~JavaScript </p>
-            <div style="justify-content: center;"><a class="btn btn-warning " href="#projehol">view my projects</a> <button onclick="alert('No community yet')" class="btn btn-light">Join my community</button></div>
+            <video autoplay loop muted>
+                <source src="programingvideo.mp4">
+            </video>
+            <div class="div2">
+                <h2>Semih BOZKURT</h2>
+                <p>Programer: Python~HTML~CSS~JavaScript </p>
+                <div style="justify-content: center;"><a class="btn btn-warning " href="#projehol">view my projects</a> <button onclick="alert('No community yet')" class="btn btn-light">Join my community</button></div>
+            </div>
         </div>
         <hr>
-        <div class="port">
+        <div class="port" style="position: relative;">
             <div style="flex: 1; width: 100%; height: 50vh; background-position: center; background-size: cover; " class="bg1"></div>
             <div style="flex: 2; padding: 15px;">
                 <h3>About me</h3>
                 <p>Hi I am Semih. I am learning web devolopment</p>
+                <span class="spinner-grow text-success" style="position: absolute; top: 15px; right: 15px;"></span>
+                <span class="spinner-grow text-danger" style="position: absolute; bottom: 15px; right: 15px;"></span>
             </div>
         </div>
 <hr>
@@ -81,7 +108,7 @@
                 </div>
                 <!--project2-->
                 <div class="project ">
-                    <h6>Notepad</h6>
+                    <h6>Form</h6>
                     <div style="padding: 3px; height: 120px;"> <img src="formbildet.png" style="height:100%; width: 100%; border-radius: 8px;"></div>
                     <p>A basic Form</p>
                     <div><a class="btn btn-dark " style="width: 100%;" href="https://github.com/semihbozkurt/codingal/blob/main/class40/notepad.py" target="_blank">Github</a></div>
@@ -99,6 +126,18 @@
             </div>
             
         </div>
+
+        <div style="display: flex; align-items: center; justify-content: center;">
+            <ul class="pagination">
+                <li class="page-item"><a class="page-link" href="#">prev</a></li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">4</a></li>
+                <li class="page-item"><a class="page-link" href="#">next</a></li>
+            </ul>
+        </div>
+
 
     </body>
 
